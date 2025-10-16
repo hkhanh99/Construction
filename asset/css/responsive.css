@@ -1,0 +1,467 @@
+@media (max-width: 739px) {
+    .section-padding30 {
+        padding-top: 70px;
+        padding-bottom: 20px;
+    }
+
+
+    /* header */
+    .header__bottom {
+        padding: 10px 20px;
+    }
+
+    .header__top,
+    .header__btn,
+    .header__menu {
+        display: none;
+    }
+
+    .mobile__menu {
+        position: absolute;
+        right: 0px;
+        width: 100%;
+        z-index: 99;
+    }
+
+    .slicknav__menu {
+        font-size: 16px;
+        background: #4c4c4c;
+        padding: 5px;
+    }
+
+    /* slider */
+    .slider {
+        min-height: 300px;
+        top: 0;
+    }
+
+    .slider--caption {
+        margin-left: 56px;
+        margin-top: 0;
+        padding-top: 172px;
+        padding-bottom: 146px;
+
+    }
+
+    .small span {
+        margin-bottom: 20px;
+    }
+
+    .big h1 {
+        font-size: 42px;
+    }
+
+    .big h2 {
+        font-size: 27px;
+        margin-bottom: 25px;
+        margin-left: 0;
+    }
+
+    .under {
+        margin-top: 36px;
+    }
+
+    /* service */
+    .front-text h2 {
+        font-size: 40px;
+        line-height: 1.4;
+    }
+
+    span.back-text {
+        font-size: 56px;
+        transform: translateY(-136%);
+    }
+
+    .Services__menu {
+        flex-wrap: wrap;
+    }
+
+    .Service__menu--left,
+    .Service__menu--mid,
+    .Service__menu--right {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    /* Who we are */
+    .About__content--left {
+        width: 100%;
+        padding-left: 30px;
+    }
+
+    .About__content--right {
+        width: 100%;
+        padding-top: 50px;
+    }
+
+    .title span.back-text {
+        font-size: 56px;
+        transform: translateY(-136%);
+    }
+
+    /* Projects */
+    .Menu-items{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .Project__heading {
+        justify-content:flex-start;
+    }
+
+    .Project__heading--left .front-text h2 {
+        padding: 0 15px;
+    }
+
+    .project-caption h4 {
+        font-size: 25px;
+    }
+    .Project__contents--first,
+.Project__contents--second,
+.Project__contents--third,
+.Project__contents--forth,
+.Project__contents--fifth,
+.Project__contents--sixth{
+    flex-basis: 100%;
+    width: 100%;
+}
+    /* Last talk */
+    .Contact__contents--title span.back-text {
+        font-size: 56px;
+        transform: translateY(-129%);
+    }
+
+    .Contact__contents {
+        max-width: 82%;
+        flex: 0 0 100%;
+    }
+
+    .Count--clients {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .single-counter {
+        padding: 42px 0;
+    }
+
+    /* Our Teams */
+    .Team-kit {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .Teams-member {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    /* Feedback */
+    .Feedback {
+        padding-top: 80px;
+        padding-bottom: 60px;
+    }
+
+    .Feedback .front-text h2 {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .Feedback__title span.back-text {
+        transform: translateY(-137%);
+        margin-left: 14px;
+    }
+
+    .Feedback__body {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .button--next,
+    .button--previous {
+        display: none;
+    }
+
+    /* News */
+    .News__title {
+        margin-bottom: 0;
+    }
+
+    .news-caption {
+        padding: 10px;
+    }
+
+    .News--content {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    /* footer */
+    .col-md-4 {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .col-sm-2 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .col-md-2 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .col-lg-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .footer__bg {
+        padding-top: 50px;
+        padding-bottom: 0px;
+    }
+
+    /* Scroll up */
+    #ScrollUp {
+        display: none;
+    }
+}
+
+@media (min-width:740px) and (max-width:1023px){
+    .section-padding30 {
+        padding-top: 80px;
+        padding-bottom: 20px;
+
+    }
+    /* header */
+    .header__bottom {
+        padding: 10px 20px;
+    }
+
+    .header__top,
+    .header__btn,
+    .header__menu {
+        display: none;
+    }
+
+    .mobile__menu {
+        position: absolute;
+        right: 0px;
+        width: 100%;
+        z-index: 99;
+    }
+
+    .slicknav__menu {
+        font-size: 16px;
+        background: #4c4c4c;
+        padding: 5px;
+    }
+
+    /* slider */
+    .slider {
+        min-height: 300px;
+        top: 0;
+    }
+
+    .slider--caption {
+        margin-left: 56px;
+        margin-top: 0;
+        padding-top: 172px;
+        padding-bottom: 146px;
+
+    }
+
+    .small span {
+        margin-bottom: 20px;
+    }
+
+    .big h1 {
+        font-size: 110px;
+    }
+
+    .big h2 {
+        font-size: 60px;
+    }
+
+    .under {
+        margin-top: 56px;
+    }
+
+    /* service */
+   
+
+    .Services__menu {
+        flex-wrap: wrap;
+    }
+
+    .Service__menu--left,
+    .Service__menu--mid,
+    .Service__menu--right {
+        flex-basis: 50%;
+        max-width: 50%;
+    }
+
+    /* Who we are */
+    .About__content--left {
+        width: 100%;
+        padding-left: 30px;
+    }
+
+    .About__content--right {
+        width: 100%;
+        padding-top: 50px;
+    }
+
+    .title span.back-text {
+        font-size: 117px;
+        transform: translateY(-128%);
+    }
+    .About__content--left .title{
+        margin-bottom: 55px;
+    }
+    .left-body {
+        padding-right: 144px;
+    }
+    .support-img{
+        padding: 35px 18px;
+    }
+    .support-img span{
+        font-size: 35px;    
+    }
+
+    /* Projects */
+    .Project__contents--first,
+.Project__contents--second,
+.Project__contents--third,
+.Project__contents--forth,
+.Project__contents--fifth,
+.Project__contents--sixth{
+    flex-basis: 50%;
+    width: 50%;
+}
+    .Project__heading {
+        justify-content: unset;
+    }
+
+    .Project__heading--left .front-text h2 {
+        padding: 0 15px;
+    }
+
+    .project-caption h4 {
+        font-size: 25px;
+    }
+
+    /* Last talk */
+    .Contact__contents--title span.back-text {
+        font-size: 117px;
+        transform: translateY(-118%);
+    }
+
+    .Contact__contents {
+        max-width: 90%;
+        flex: 0 0 100%;
+    }
+
+    .Count--clients {
+        flex-basis: 33.33333%;
+        width: 33.33333%;
+    }
+
+    .single-counter {
+        padding: 72px 0;
+    }
+
+    /* Our Teams */
+    .Team-kit {
+        flex-wrap: wrap;
+        justify-content: unset;
+    }
+
+    .Teams-member {
+        flex-basis: 50%;
+        width: 50%;
+    }
+    .member-img img{
+        width:100%;
+    }
+
+    /* Feedback */
+    .Feedback {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+
+    .Feedback .front-text h2 {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .Feedback__title span.back-text {
+        transform: translateY(-114%);
+        margin-left: 14px;
+    }
+
+    .Feedback__body {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .button--next{
+        right: 42px;
+    }
+    .button--previous{
+        right: 82px;
+    }
+    .Feedback__contents{
+        padding-right: 139px;
+    }
+  
+
+    /* News */
+    .News__title {
+        margin-bottom: 8px;
+        padding: 0 15px;
+    }
+
+    .news-caption {
+        padding: 10px;
+    }
+
+    .News--content {
+        flex: 0 0 50%;
+        width: 50%;
+    }
+
+    /* footer */
+    .col-md-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+
+    .col-sm-2 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+
+    .col-md-2 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+
+    .col-lg-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .footer__bg {
+        padding-top: 50px;
+        padding-bottom: 0px;
+    }
+
+    /* Scroll up */
+    #ScrollUp {
+        display: none;
+    }
+    .w-50{
+        width: 50% !important;
+    }
+}
